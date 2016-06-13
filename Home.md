@@ -1,1 +1,4 @@
-Welcome to the midi-looper wiki!
+Welcome to the MIDI Looper Wiki
+
+Content:
+- [[Thirdparty Dependencies]]
