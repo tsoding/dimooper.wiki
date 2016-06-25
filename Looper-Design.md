@@ -1,6 +1,12 @@
+# Looper Design
+
+## Essential Parameters
+
 The most essential parameters of a song played with the Looper are
 - *Tempo* - the amount of *beats* per minute.
 - *Measure* - the amount of *beats* per [bar]. 
+
+## Time Quantization
 
 Everything that is recording from the user input is quantized by time:
 
