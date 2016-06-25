@@ -4,7 +4,7 @@ The most essential parameters of a song played with the Looper are
 
 Everything that is recording from the user input is quantized by time:
 
-![Time Quantization](time-quatization.png)
+![Time Quantization](imgs/time-quantization.png)
 
 The quantization is controlled by the *quantization level*. The *beats* inside of the measure form the 1st level of quantization. Subdividing those *beats* creates the 2nd level of quantization and so on. The exact amount of *quantization levels* is configurable. 
 
