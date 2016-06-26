@@ -18,4 +18,7 @@ quantization. Subdividing those *beats* creates the 2nd level of
 quantization and so on. The exact amount of *quantization levels* is
 configurable.
 
+We can also consider the *measure* itself to be a special case of the
+*quantization level*. Let's call that a 0th level of quantization.
+
 [bar]: https://en.wikipedia.org/wiki/Bar_(music)
