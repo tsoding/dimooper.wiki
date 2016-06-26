@@ -21,4 +21,8 @@ configurable.
 We can also consider the *measure* itself to be a special case of the
 *quantization level*. Let's call that a 0th level of quantization.
 
+There can be different strategies of the quantization level
+subdividing. It's not clear which one is the best to follow. Maybe
+this should be even a configurable parameter.
+
 [bar]: https://en.wikipedia.org/wiki/Bar_(music)
