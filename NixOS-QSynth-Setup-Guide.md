@@ -1,12 +1,12 @@
 Currently Dimooper doesn't generate any actual sound and completely
 relies on an external synth. In this guide we gonna see how to make
 Dimooper work on NixOS with [QSynth] and an external MIDI
-Controller. It is probably possible to use a different similar to
-QSynth synthesizer, but we gonna focus on QSynth since I use it. We
-are not gonna use Jack, because for some reason it doesn't work on my
-system and I still don't know why. We gonna use ALSA sequencer
-then. It's probably possible to make that thing work with Jack. But
-I've never have a chance to try that.
+Controller. It is probably possible to use a different synthesizer
+similar to QSynth, but we gonna focus on QSynth since that's what I'm
+using. We are not gonna use Jack, because for some reason it doesn't
+work on my system and I still don't know why. We gonna use ALSA
+sequencer instead. It's probably possible to make that thing work with
+Jack, but I've never had a chance to try that.
 
 ## Setting up a MIDI Controller
 
@@ -14,13 +14,13 @@ I'm using [Novation Launchkey Mini], because that's the only portable
 MIDI controller that I have. I really hope that Dimooper can work with
 other MIDI controllers. :)
 
-Not sure what problems could happen during setting up a MIDI
-controller. I just plugged it in my laptop via USB (because apparently
-that's the only connection supported by Launchkey Mini) and the system
-simply picked it up. Try doing the same and check if [amidi] (it's a
-part of alsa-utils, by the way) sees your device:
+Not sure what problems could occur while setting up a MIDI
+controller. I just plugged it into my laptop via USB (because
+apparently that's the only connection supported by Launchkey Mini) and
+the system simply picked it up. Try doing the same and check if
+[amidi] (it's a part of alsa-utils, by the way) sees your device:
 
-```sh
+```
 $ amidi -l
 Dir Device    Name
 IO  hw:3,0,0  Launchkey Mini MIDI 1
@@ -30,10 +30,9 @@ $
 
 ## Setting up QSynth
 
-I assume that you have QSynth installed in your system by whatever
-convenient way for you. For example with `nix-env` command:
+I assume that you have QSynth installed, e.g. with `nix-env` command:
 
-```sh
+```
 $ nix-env -i qsynth
 ```
 
@@ -51,13 +50,13 @@ Leave QSynth running for your entire Dimooper session.
 
 Go to the Dimooper development environment:
 
-```sh
+```
 $ nix-shell dimooper.nix -A dimooperEnv
 ```
 
 Build and run Dimooper without arguments:
 
-```sh
+```
 $ cargo run
      Running `target/debug/dimooper`
 0) Output: Midi Through Port-0
@@ -80,13 +79,13 @@ my case they are:
 
 The next step is to provide the port numbers to Dimooper accordingly:
 
-```sh
+```
 $ cargo run 3 6
 ```
 
 ---
 
-That's the entire setup for now. We really hope to simply this in the
+That's the entire setup for now. We really hope to simplify this in the
 future.
 
 [QSynth]: http://qsynth.sourceforge.net/qsynth-index.html
