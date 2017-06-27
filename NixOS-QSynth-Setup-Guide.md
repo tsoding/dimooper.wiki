@@ -51,7 +51,7 @@ Leave QSynth running for your entire Dimooper session.
 Go to the Dimooper development environment:
 
 ```
-$ nix-shell dimooper.nix -A dimooperEnv
+$ nix-shell
 ```
 
 Build and run Dimooper without arguments:
