@@ -48,7 +48,7 @@ Leave QSynth running for your entire Dimooper session.
 
 ## Setting up Dimooper
 
-Go to the Dimooper development environment:
+Before enabling the development environment please setup [Mozilla NixOS Overlay][mozilla-overlay]. Then,
 
 ```
 $ nix-shell
@@ -93,3 +93,4 @@ future.
 [amidi]: http://alsa.opensrc.org/Amidi
 [General MIDI]: https://en.wikipedia.org/wiki/General_MIDI
 [SoundFonts]: https://en.wikipedia.org/wiki/SoundFont
+[mozilla-overlay]: https://github.com/mozilla/nixpkgs-mozilla
